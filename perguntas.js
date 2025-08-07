@@ -1,23 +1,23 @@
 criaCartao(
-    'Programação',
-    'O que é Python?',
-    'O Python é uma linguagem de programação'
+    'História 1',
+    'Qual acontecimento histórico mais marcou o mundo?',
+    'A Segunda Guerra Mundial,pelo impacto global que causou'
 )
 
 criaCartao(
-    'Geografia',
-    'Qual a capital da França?',
-    'A capital da França é Paris'
+    'História 2',
+    'Qual momento histórico que vocẽ admira?',
+    'A inependẽcia do Brasil, em 1822.'
 )
 
 criaCartao(
-    'Programação',
-    'O que é uma função?',
-    'Uma função é um bloco de código que executa alguma tarefa'
+    'História 3',
+    'Quem é uma figura histórico que vocẽ admira?',
+    'Martin luther King, pela luta pelos direitos civis.'
 )
 
 criaCartao(
-    'Lingua inglesa',
-    'Como se diz oi em Inglês?',
-    'Oi em ingles é HI (RAI)'
+    'História 4',
+    'Por que estudar história é importante?',
+    'Para entender o presente e evitar os erros do passado'
 )
